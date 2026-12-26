@@ -24,11 +24,11 @@ function Hero({ stats, freshness }) {
           <div className="min-w-0">
             <h1 className="font-serif" style={{fontSize: 'clamp(19px, 2.1vw, 28px)', lineHeight: 1.05, letterSpacing: '-0.02em', fontWeight: 600}}>
               World Cup 26 Goal Map
-              <span className="gold-shimmer italic" style={{marginLeft: '0.3em'}}>— every goal, live.</span>
+              <span className="gold-shimmer italic" style={{marginLeft: '0.3em'}}>— every goal.</span>
             </h1>
             <div className="flex items-center gap-2 flex-wrap" style={{marginTop: 4}}>
               <span className="pill font-mono" style={{color: COLORS.gold2, border: `1px solid rgba(200,16,46,0.5)`, background: 'rgba(200,16,46,0.10)', letterSpacing: '0.06em', textTransform: 'uppercase', fontWeight: 700, fontSize: '10px'}}>
-                ● LIVE
+                ● FINAL
               </span>
               <span className="pill font-mono" style={{color: COLORS.muted2, fontSize: '10px'}}>{updatedLabel}</span>
             </div>
